@@ -1,0 +1,14 @@
+{
+    "name":  "mfe-restaurante",
+    "private":  true,
+    "workspaces":  [
+                       "apps/*"
+                   ],
+    "devDependencies":  {
+                            "concurrently":  "^9.0.0"
+                        },
+    "scripts":  {
+                    "start":  "concurrently -n cardapio,pedido,container \"npm run start -w apps/cardapio\" \"npm run start -w apps/pedido\" \"npm run start -w apps/container\"",
+                    "build":  "concurrently -n cardapio,pedido,container \"npm run build -w apps/cardapio\" \"npm run build -w apps/pedido\" \"npm run build -w apps/container\""
+                }
+}

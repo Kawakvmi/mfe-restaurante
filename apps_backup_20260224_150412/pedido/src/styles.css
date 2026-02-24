@@ -1,0 +1,13 @@
+﻿:root { font-family: Arial, sans-serif; }
+.pedido-wrap { border: 1px solid #e6e6e6; border-radius: 10px; padding: 16px; background: #fff; }
+.pedido-header { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.pedido-title { margin: 0 0 6px; font-size: 20px; }
+.pedido-subtitle { margin: 0; color: #555; font-size: 13px; }
+.pedido-btn { border: 1px solid #111; border-radius: 10px; padding: 10px 12px; cursor: pointer; background: #fff; color: #111; font-weight: 700; }
+.pedido-btn:hover { background: #111; color: #fff; }
+.pedido-empty { padding: 14px; background: #fafafa; border: 1px dashed #ddd; border-radius: 10px; color: #444; font-size: 13px; }
+.pedido-list { display: flex; flex-direction: column; gap: 10px; }
+.pedido-item { border: 1px solid #efefef; border-radius: 10px; padding: 12px; background: #fafafa; display: flex; flex-direction: column; gap: 6px; }
+.pedido-item-left { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.pedido-item-qty { font-size: 12px; }
+.pedido-item-desc { color: #444; font-size: 13px; }

@@ -1,0 +1,64 @@
+:root {
+  font-family: Arial, sans-serif;
+}
+
+.cardapio-wrap {
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  padding: 16px;
+  background: #ffffff;
+}
+
+.cardapio-title {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.cardapio-subtitle {
+  margin: 0 0 14px;
+  color: #555;
+  font-size: 13px;
+}
+
+.cardapio-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.cardapio-card {
+  border: 1px solid #efefef;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fafafa;
+}
+
+.cardapio-card-title {
+  margin: 0;
+  font-size: 16px;
+}
+
+.cardapio-card-desc {
+  margin: 8px 0 12px;
+  color: #444;
+  font-size: 13px;
+}
+
+.cardapio-card-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.cardapio-btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  background: #111;
+  color: #fff;
+  font-weight: 600;
+}
+
+.cardapio-btn:hover {
+  opacity: 0.92;
+}
